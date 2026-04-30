@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "judul": "Avengers: Endgame",
+    "tahun_rilis": 2019,
+    "sutradara": "Anthony dan Joe Russo",
+    "sinopsis": "Setelah Thanos menghancurkan setengah kehidupan di alam semesta, para pahlawan Bumi berkumpul kembali untuk mengembalikan semuanya.",
+    "rating": 8.4,
+    "bahasa": "English",
+    "cover": "https://images.unsplash.com/photo-1517601641656-2537b748fd70?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 2,
+    "judul": "La La Land",
+    "tahun_rilis": 2016,
+    "sutradara": "Damien Chazelle",
+    "sinopsis": "Seorang pianis jazz dan seorang aktris berjuang untuk meraih impian di Los Angeles sambil menjaga kisah cinta mereka.",
+    "rating": 8,
+    "bahasa": "English",
+    "cover": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "judul": "\"Avengers\"",
+    "tahun_rilis": 2019,
+    "sutradara": "Russo Brothers",
+    "sinopsis": "Film superhero",
+    "rating": 9,
+    "bahasa": "English",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcACuP2ebU21brErz3OgGf96Z3DWp85qGnEQ&s\""
+  }
+]

@@ -1,0 +1,18 @@
+body {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.movie-card img {
+  object-fit: cover;
+  height: 240px;
+}
+
+.movie-banner {
+  min-height: 320px;
+  object-fit: cover;
+}
